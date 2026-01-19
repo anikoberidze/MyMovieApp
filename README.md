@@ -1,70 +1,144 @@
-# Getting Started with Create React App
+# 🎬 Filmcraft - Movie Discovery Web Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive movie discovery application built with React.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- 🎥 Browse popular movies
+- 🔍 Search for movies by title
+- ❤️ Add movies to favorites
+- 🌓 Dark/Light theme toggle
+- 📱 Fully responsive design
+- 🎨 Smooth animations and transitions
+- 💾 LocalStorage for data persistence
+- 🎬 Detailed movie information pages
 
-### `npm start`
+## 🛠️ Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React** - UI library
+- **React Hooks** - State management (useState, useEffect, useContext, custom hooks)
+- **React Router** - Custom hash-based routing
+- **Tailwind CSS** - Styling
+- **LocalStorage** - Data persistence
+- **Lucide React** - Icons
+- **TMDB API** - Movie data (optional)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📦 Installation
 
-### `npm test`
+1. Clone the repository:
+```bash
+git clone <your-repo-url>
+cd filmcraft
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. Install dependencies:
+```bash
+npm install
+```
 
-### `npm run build`
+3. (Optional) Add TMDB API key:
+   - Get a free API key from [TMDB](https://www.themoviedb.org/settings/api)
+   - Open `src/config/api.js`
+   - Replace empty string with your API key
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+4. Start the development server:
+```bash
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+5. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📁 Project Structure
+```
+filmcraft/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/        # Reusable UI components
+│   │   ├── Layout.jsx
+│   │   ├── MovieCard.jsx
+│   │   └── Modal.jsx
+│   ├── pages/            # Page components
+│   │   ├── HomePage.jsx
+│   │   ├── SearchPage.jsx
+│   │   ├── FavoritesPage.jsx
+│   │   └── MovieDetailsPage.jsx
+│   ├── hooks/            # Custom React hooks
+│   │   ├── useLocalStorage.js
+│   │   ├── useFetch.js
+│   │   └── useRouter.js
+│   ├── context/          # React Context
+│   │   └── ThemeContext.jsx
+│   ├── router/           # Custom routing
+│   │   └── Router.jsx
+│   ├── data/             # Mock data
+│   │   └── mockMovies.js
+│   ├── config/           # Configuration
+│   │   └── api.js
+│   ├── App.jsx           # Main app component
+│   ├── index.js          # Entry point
+│   └── index.css         # Global styles
+├── package.json
+└── README.md
+```
 
-### `npm run eject`
+## 🎯 Features Implemented
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Required Features ✅
+- ✅ 3+ pages (Home, Search, Favorites, Movie Details)
+- ✅ Functional components only
+- ✅ React Hooks (useState, useEffect, useContext, custom hooks)
+- ✅ Custom Router implementation
+- ✅ API integration (TMDB API with fallback to mock data)
+- ✅ LocalStorage for favorites and theme
+- ✅ Responsive design (mobile-first approach)
+- ✅ Animations and modal windows
+- ✅ Clean folder structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Bonus Features ⭐
+- ⭐ Dark/Light theme toggle
+- ⭐ Multiple custom hooks
+- ⭐ Context API for state management
+- ⭐ Advanced animations
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🎨 Design Features
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Purple accent color theme
+- Smooth hover effects and transitions
+- Card-based layout
+- Bottom navigation for mobile
+- Sticky header
+- Loading states
+- Empty states with helpful messages
+- Gradient overlays
+- Backdrop blur effects
 
-## Learn More
+## 📱 Responsive Breakpoints
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Mobile: < 640px
+- Tablet: 640px - 1024px
+- Desktop: > 1024px
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🔧 Custom Hooks
 
-### Code Splitting
+- `useLocalStorage` - Persist data to localStorage
+- `useFetch` - Fetch data from APIs
+- `useRouter` - Navigation and routing
+- `useTheme` - Theme management
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🚀 Build for Production
+```bash
+npm run build
+```
 
-### Analyzing the Bundle Size
+## 📝 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+MIT
 
-### Making a Progressive Web App
+## 👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+ani
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Made with ❤️ and React
