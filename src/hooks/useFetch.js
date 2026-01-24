@@ -1,13 +1,13 @@
 import { useState, useEffect } from 'react';
 
-export const useFetch = (url, dependencies = []) => {
+export const useFetch = (url) => {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
     if (!url) return;
-    
+
     const fetchData = async () => {
       setLoading(true);
       try {
@@ -24,7 +24,6 @@ export const useFetch = (url, dependencies = []) => {
     };
 
     fetchData();
-  }, dependencies);
-
+  }, [url]); 
   return { data, loading, error };
 };
